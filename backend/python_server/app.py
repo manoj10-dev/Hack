@@ -460,4 +460,5 @@ if __name__ == '__main__':
     # But we wrote to backend/.env, so we need to load it
     # load_dotenv moved to top
         
-    app.run(host='0.0.0.0', port=5002, debug=True)
+    port = int(os.environ.get('PORT', 5002))
+    app.run(host='0.0.0.0', port=port, debug=True)
